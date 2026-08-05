@@ -5,8 +5,8 @@
 replicaCount: 1
 
 image:
-  repository: nginx:alpine
-  tag: 1.31.0
+  repository: nginx
+  tag: 1.31.0-alpine
   pullPolicy: IfNotPresent
 
 containerPort: 80
